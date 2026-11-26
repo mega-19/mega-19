@@ -64,6 +64,7 @@
 
 - 💻 GitHub: [@mega-19](https://github.com/mega-19)
 - 🌐 الموقع الشخصي: [mega-19.github.io](https://mega-19.github.io)
+- ✈️ تليجرام: [@Hamada1Mohammed](https://t.me/Hamada1Mohammed)
 - 📝 المدونة: [megatechniya.blogspot.com](http://megatechniya.blogspot.com)
 - 🐛 لأي استفسار أو اقتراح: افتح Issue في أي مستودع أو تواصل عبر المدونة.
 
