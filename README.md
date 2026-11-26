@@ -21,10 +21,9 @@
 
 - **Front End Designer** ومطور أندرويد باستخدام **Kotlin + Jetpack Compose**.
 - مهتم بتطبيقات Material 3، وأدوات الـ Root وLSPosed على أندرويد.
-- أبني مشاريع ويب تفاعلية (HTML/CSS/JS) وربطها بـ APIs زي Steam وTelegram وMikroTik.
 - أعمل تحت اسم **HMK**، وموقعي الشخصي التفاعلي هنا: [mega-19.github.io](https://mega-19.github.io).
 
-> هذا الملف هو صفحة بروفايلي على GitHub، وتم تحديثه بالكامل ليعرض مهاراتي ومشاريعي.
+> هذا الملف هو صفحة بروفايلي على GitHub، ويعرض مهاراتي ومشروعي الحالي.
 
 ---
 
@@ -38,9 +37,6 @@
 ![Jetpack Compose](https://img.shields.io/badge/Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![LSPosed](https://img.shields.io/badge/LSPosed-00C2FF?style=for-the-badge)
 ![Magisk / Root](https://img.shields.io/badge/Magisk-Root-5878A7?style=for-the-badge)
-![APIs](https://img.shields.io/badge/REST%20APIs-6C5CE7?style=for-the-badge)
-![MikroTik](https://img.shields.io/badge/MikroTik-DE3942?style=for-the-badge)
-![Telegram Bot](https://img.shields.io/badge/Telegram%20API-24A1DE?style=for-the-badge&logo=telegram&logoColor=white)
 
 ---
 
@@ -49,14 +45,8 @@
 | المشروع | النوع | الوصف | الرابط |
 |---|---|---|---|
 | **MacChanger Material v4.4** | Android / Kotlin | إعادة بناء Material 3 لتطبيق تغيير MAC مع وحدة LSPosed مدمجة، عربي/إنجليزي، يعمل على AOSP/GSI وOneUI. | [GitHub](https://github.com/mega-19/MacChanger-Material) · [APK](https://github.com/mega-19/MacChanger-Material/releases/tag/v4.4) |
-| **MikroTikManager** | Android / API | تطبيق أندرويد لإدارة ومراقبة أجهزة MikroTik عبر API. | قريباً |
-| **ATVLauncher v1 / v2** | Android TV | مشغل واجهة مخصص لأجهزة Android TV. | قريباً |
-| **P2P Chat** | Web | تطبيق دردشة Client-Side يدعم المحادثات الجماعية وتعديل الملف الشخصي. | قريباً |
-| **Steam Deals** | Web | تطبيق ويب يعرض عروض وألعاب Steam المجانية أولاً بأول مع بحث وفلترة ومفضلة. | [معاينة](https://hmk2001.blogspot.com/p/blog-page.html) |
-| **نظام الرسائل المجهولة** | Web / Telegram | صفحة ويب لإرسال رسائل مجهولة إلى قناة تليجرام عبر Telegram API. | قريباً |
-| **اقتباسات اليوم** | Android | تطبيق أندرويد يعرض آلاف الاقتباسات المصنفة و"اقتباس اليوم". | قريباً |
 
-> الصفحة التفاعلية الكاملة بكل الصور والفلاتر موجودة هنا: [Portfolio Site](https://mega-19.github.io)
+> صفحتي التفاعلية موجودة هنا: [Portfolio Site](https://mega-19.github.io)
 
 ---
 
