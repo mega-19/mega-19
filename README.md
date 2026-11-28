@@ -37,6 +37,8 @@
 ![Jetpack Compose](https://img.shields.io/badge/Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![LSPosed](https://img.shields.io/badge/LSPosed-00C2FF?style=for-the-badge)
 ![Magisk / Root](https://img.shields.io/badge/Magisk-Root-5878A7?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![ADB](https://img.shields.io/badge/ADB-DSU-00C2FF?style=for-the-badge)
 
 ---
 
@@ -45,6 +47,7 @@
 | المشروع | النوع | الوصف | الرابط |
 |---|---|---|---|
 | **MacChanger Material v4.4** | Android / Kotlin | إعادة بناء Material 3 لتطبيق تغيير MAC مع وحدة LSPosed مدمجة، عربي/إنجليزي، يعمل على AOSP/GSI وOneUI. | [GitHub](https://github.com/mega-19/MacChanger-Material) · [APK](https://github.com/mega-19/MacChanger-Material/releases/tag/v4.4) |
+| **GSI DSU Toolkit v1.1.0** | Windows / Python (ADB) | أداة ADB-only لتثبيت صور GSI عبر DSU مع Magisk اختياري جوّه الصورة، إقلاع دائم آمن ورجوع للنظام الأصلي، وواجهة عربية مبسّطة لأي روم. | [GitHub](https://github.com/mega-19/GSI-DSU-Toolkit) · [EXE](https://github.com/mega-19/GSI-DSU-Toolkit/releases/tag/v1.1.0) |
 
 > صفحتي التفاعلية موجودة هنا: [Portfolio Site](https://mega-19.github.io)
 
