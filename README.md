@@ -48,7 +48,7 @@
 |---|---|---|---|
 | **MacChanger Material v4.4** | Android / Kotlin | إعادة بناء Material 3 لتطبيق تغيير MAC مع وحدة LSPosed مدمجة، عربي/إنجليزي، يعمل على AOSP/GSI وOneUI. | [GitHub](https://github.com/mega-19/MacChanger-Material) · [APK](https://github.com/mega-19/MacChanger-Material/releases/tag/v4.4) |
 | **GSI DSU Toolkit v1.1.0** | Windows / Python (ADB) | أداة ADB-only لتثبيت صور GSI عبر DSU مع Magisk اختياري جوّه الصورة، إقلاع دائم آمن ورجوع للنظام الأصلي، وواجهة عربية مبسّطة لأي روم. | [GitHub](https://github.com/mega-19/GSI-DSU-Toolkit) · [EXE](https://github.com/mega-19/GSI-DSU-Toolkit/releases/tag/v1.1.0) |
-| **Mini MikroTik Hotspot v0.9** | Android / Kotlin + Compose | بوابة دخول وهوتسبوت أصلي: مستخدمون وكوبونات وحصص تراكمية وتعطيل تلقائي وسرعة وDNS وWalled Garden وRADIUS وREST API ونسخ احتياطي. | [GitHub](https://github.com/mega-19/MiniHotspot) · [APK](https://github.com/mega-19/MiniHotspot/blob/main/apk/MiniHotspot-debug.apk) · [الدليل](https://github.com/mega-19/MiniHotspot/blob/main/docs/MiniHotspot-User-Guide.pdf) |
+| **Mini MikroTik Hotspot v0.9** | Android / Kotlin + Compose | بوابة دخول وهوتسبوت أصلي: مستخدمون وكوبونات وحصص تراكمية وتعطيل تلقائي وسرعة وDNS وWalled Garden وRADIUS وREST API ونسخ احتياطي. | [GitHub](https://github.com/mega-19/Mini-MikroTik-Hotspot) · [APK](https://github.com/mega-19/Mini-MikroTik-Hotspot/blob/main/apk/MiniHotspot-debug.apk) · [الدليل](https://github.com/mega-19/Mini-MikroTik-Hotspot/blob/main/docs/MiniHotspot-User-Guide.pdf) |
 
 > صفحتي التفاعلية موجودة هنا: [Portfolio Site](https://mega-19.github.io)
 
